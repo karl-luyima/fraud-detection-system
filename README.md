@@ -1,11 +1,10 @@
-# Fraud Detection System
 
+# Fraud Detection System
 This is a fraud detection system built with Python and Laravel. It allows users to predict whether a transaction is fraudulent or normal using a trained machine learning model. The Laravel UI communicates with a Flask API that serves the model.
 
 ---
 
 ## Features
-
 - Web interface to input transaction features.
 - Machine learning model predicts fraud or normal transactions.
 - Python backend handles data preprocessing, model loading, and prediction.
@@ -13,10 +12,19 @@ This is a fraud detection system built with Python and Laravel. It allows users 
 
 ---
 
-## Folder Structure
-
-
 ---
+## Folder Structure
+fraud-detection-system/
+│
+├─ app.py # Flask API entry point
+├─ data/ # Dataset folder (not pushed to GitHub due to size)
+├─ model/ # Saved model and scaler
+│ ├─ fraud_model.pkl
+│ └─ scaler.pkl
+├─ src/ # Python scripts
+│ ├─ detect.py
+│ ├─ model.py
+│ └─ preprocess.py
 
 
 
